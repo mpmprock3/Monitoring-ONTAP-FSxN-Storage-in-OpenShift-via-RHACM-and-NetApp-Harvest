@@ -166,7 +166,7 @@ kind: ConfigMap
 apiVersion: v1
 metadata:
   name: observability-metrics-custom-allowlist
-  namespace: netapp-harvest
+  namespace: open-cluster-management-observability
 data:
   uwl_metrics_list.yaml: |
     names:
