@@ -171,20 +171,24 @@ data:
   uwl_metrics_list.yaml: |
     names:
       - poller_status
+      - netapp_poller_status
       - node_labels
+      - volume_size_used
+      - netapp_volume_size_used
     matches:
-      - ^aggr_.*
-      - ^cluster_.*
-      - ^volume_.*
-      - ^svm_.*
-      - ^lif_.*
-      - ^iscsi_lif_.*
-      - ^fcp_lif_.*
-      - ^nvme_lif_.*
-      - ^qos_.*
-      - ^flashpool_.*
-      - ^copy_manager_.*
-      - ^fabricpool_.*
+      - '__name__=~"^aggr_.*"'
+      - '__name__=~"^cluster_.*"'
+      - '__name__=~"^volume_.*"'
+      - '__name__=~"^svm_.*"'
+      - '__name__=~"^lif_.*"'
+      - '__name__=~"^iscsi_lif_.*"'
+      - '__name__=~"^fcp_lif_.*"'
+      - '__name__=~"^nvme_lif_.*"'
+      - '__name__=~"^qos_.*"'
+      - '__name__=~"^flashpool_.*"'
+      - '__name__=~"^copy_manager_.*"'
+      - '__name__=~"^fabricpool_.*"'
+      - '__name__=~"^netapp_.*"'
 EOF
 ```
 
